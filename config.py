@@ -14,4 +14,4 @@ ARXIV_QUERY = (
 )
 
 # Nombre maximum d'articles à récupérer.
-MAX_RESULTS = 10
+MAX_RESULTS = 3
