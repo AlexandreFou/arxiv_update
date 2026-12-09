@@ -1,0 +1,10 @@
+utilisation de langgraph et langchain
+
+une clée api
+
+docker et docker compose
+
+CI/CD -> git + github -> tester les pr
+
+
+
